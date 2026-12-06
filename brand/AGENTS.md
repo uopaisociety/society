@@ -14,7 +14,24 @@ Read [README.md](README.md), [QUICK-MEDIA.md](QUICK-MEDIA.md) and [tokens.json](
 
 ### 1. WhatsApp Community (Highest Priority Conversion Channel)
 
-Every WhatsApp chat graphic is **5:3 landscape, exported at 1800 × 1080**. Never portrait. Start from the 5:3 [quick landscape templates](QUICK-MEDIA.md#pick-a-template) and export them at 1800 × 1080. Use the [9:16 layout](QUICK-MEDIA.md#pick-a-template) for Status. Pair a chat graphic with:
+Every WhatsApp chat graphic is **5:3 landscape, exported at 1800 × 1080**. Never portrait. Start from the 5:3 [quick landscape templates](QUICK-MEDIA.md#pick-a-template) and export them at 1800 × 1080. Use the [9:16 layout](QUICK-MEDIA.md#pick-a-template) for Status.
+
+WhatsApp recompresses chat images, so check readability on the 1800 × 1080 export before approval:
+
+- No text smaller than 32 px, including mono tags, labels and URLs. Key facts or numbers at least 56 px. The title at least 100 px.
+- Every text element needs at least 4.5:1 contrast against its actual local background, including card fills and gradients. Do not use faint or low-opacity secondary text.
+- Keep grain very subtle, at about 3% at most, and never behind text under 56 px. Keep gradients smooth.
+- Aim for about five information blocks. Cut copy rather than shrinking it below the minimum.
+- Downscale the export to 800 px wide and save it as a JPEG at quality 70, to simulate WhatsApp's standard-quality recompression. Every word must still be readable. Include that preview when reviewing.
+
+```bash
+python3 brand/check-whatsapp-visual.py path/to/graphic.png
+python3 brand/check-whatsapp-visual.py path/to/graphic.png --box 90,80,400,36,kicker
+```
+
+The script checks the 1800 × 1080 size, writes the compression preview, reports a rough grain figure and global luminance, and can estimate contrast for named text boxes. It does not measure type size; check that against the source.
+
+Pair a chat graphic with:
 
 1. A one-line hook that says what is happening and when.
 2. Two or three short lines describing what participants do and what they need. Use “No coding needed, just bring a laptop” when that is accurate.
