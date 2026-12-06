@@ -38,6 +38,10 @@ For new chat graphics, use the [5:3 quick templates](QUICK-MEDIA.md#pick-a-templ
 
 **Default chat image: 5:3 landscape, 1800 × 1080.** Use this ratio for every WhatsApp chat graphic unless a post explicitly needs something else. WhatsApp can't swap an image after it's sent, so get the ratio right first. Start from the 5:3 [quick landscape templates](QUICK-MEDIA.md#pick-a-template). The 2:1 templates below are legacy layouts. Rebuild them at 1800 × 1080 and keep their treatment and safe insets (80 px sides, 72 px top and bottom, scaled proportionally).
 
+Judge type size on the 1800 × 1080 export, not on a smaller working canvas. No text may be smaller than 32 px, including mono tags, labels and URLs. Key facts or numbers are at least 56 px, and the title is at least 100 px. Every text element needs at least 4.5:1 contrast against its actual local background, including card fills and gradients. Do not use faint or low-opacity secondary text. Keep grain very subtle (about 3% at most) and never behind text under 56 px, and keep gradients smooth. Aim for about five information blocks, and cut copy rather than shrinking it.
+
+Before approval, downscale the export to 800 px wide and save it as a JPEG at quality 70, to simulate WhatsApp's standard-quality recompression. Every word must still be readable. Include that preview when reviewing. `python3 brand/check-whatsapp-visual.py path/to/graphic.png` checks the size, writes the preview and can estimate contrast for text boxes. See [AGENTS.md](AGENTS.md#1-whatsapp-community-highest-priority-conversion-channel) for the full checklist.
+
 | Delivery | Template | Size | Treatment |
 | --- | --- | --- | --- |
 | Announce a workshop, collaboration or sign-up | [Announcement](templates/whatsapp-banner-2x1.svg) | 1600 × 800 | Hybrid |
