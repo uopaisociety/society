@@ -2,7 +2,7 @@
 
 The University of Portsmouth AI Society connects technology companies, founders and recruiters with students through practical workshops, build sprints and project showcases. We’re a free, student-led UPSU society open to every course and skill level. Partners can meet students interested in AI, software and creative technology, from first-time builders to experienced GitHub contributors.
 
-[Open the interactive partnership prospectus](https://uopaisociety.github.io/society/brand/partnerships/) · [View the HTML source](brand/partnerships/index.html)
+[Open the interactive partnership prospectus](https://uopaisociety.github.io/partnerships/) · [View the HTML source](https://github.com/uopaisociety/uopaisociety.github.io/blob/main/public/partnerships/index.html)
 
 ## Partnership tracks
 

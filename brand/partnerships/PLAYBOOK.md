@@ -17,7 +17,7 @@ Open with “Before I show you what we do, can I ask what would make this worth 
 ### 3–8 minutes · Show the work
 
 1. Open the [GitHub organisation](https://github.com/uopaisociety). Show one relevant starter repo or project and open its README. Explain what a student can run, change and share. Use work already in the repo and label any proposed build as an example.
-2. Open the [prospectus](https://uopaisociety.github.io/society/brand/partnerships/#roi) at Slide 6. For offline use, download [index.html](index.html) and open the file in a browser. Type the company or contact name in **Custom meeting mode**. Click **Present** or press **P** outside the input. Use the arrow keys to move between slides.
+2. Open the [prospectus](https://uopaisociety.github.io/partnerships/#roi) at Slide 6. For offline use, download [index.html](https://raw.githubusercontent.com/uopaisociety/uopaisociety.github.io/main/public/partnerships/index.html) and open the file in a browser. Type the company or contact name in **Custom meeting mode**. Click **Present** or press **P** outside the input. Use the arrow keys to move between slides.
 3. Pick the persona and point to the metric they mentioned. Use **Talent & Recruitment Partner** for signups or profiles, **Founder / Technical Builder** for demos or introductions, and **AI Tooling / DevRel Sponsor** for onboarding or API activation.
 4. Agree who measures the action and the reporting window. A required Luma question records a response. The partner confirms external actions in aggregate. Keep partner introductions opt-in.
 
@@ -63,7 +63,7 @@ Use a real detail in the first paragraph and one specific idea. Keep the prospec
 
 Hi [Name], I’m Carlos from the AI Society at Portsmouth. I saw [specific thing they’re working on] and thought we could try a [short pilot idea] with our students.
 
-https://uopaisociety.github.io/society/brand/partnerships/
+https://uopaisociety.github.io/partnerships/
 
 If that’s something you’re looking at, happy to chat for 15 minutes. Carlos
 
@@ -71,6 +71,6 @@ If that’s something you’re looking at, happy to chat for 15 minutes. Carlos
 
 Hi [Name], good to speak today. I liked your point about [specific priority]. I’d suggest we try [one pilot] and see how many students [agreed action].
 
-https://uopaisociety.github.io/society/brand/partnerships/
+https://uopaisociety.github.io/partnerships/
 
 If that sounds about right, I’m happy to send over a date and a short outline. Carlos

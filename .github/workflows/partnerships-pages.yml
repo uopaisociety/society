@@ -1,10 +1,11 @@
-name: Publish society pages
+name: Publish legacy Society redirects
 
 on:
   push:
     branches: [main]
     paths:
       - brand/partnerships/index.html
+      - index.html
       - join/**
       - brand/logos/logo-lockup-uop.svg
       - .github/workflows/partnerships-pages.yml
@@ -31,12 +32,11 @@ jobs:
         with:
           persist-credentials: false
       - uses: actions/configure-pages@v5
-      - name: Stage the public pages
+      - name: Stage redirects and legacy logo
         run: |
           install -Dm644 brand/partnerships/index.html _site/brand/partnerships/index.html
           install -Dm644 join/index.html _site/join/index.html
-          install -Dm644 join/icon.svg _site/join/icon.svg
-          install -Dm644 join/projector.js _site/join/projector.js
+          install -Dm644 index.html _site/index.html
           install -Dm644 brand/logos/logo-lockup-uop.svg _site/brand/logos/logo-lockup-uop.svg
       - uses: actions/upload-pages-artifact@v4
         with:

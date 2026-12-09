@@ -6,6 +6,8 @@ We're a free [UPSU](https://upsu.net/groups/8f8dp/ai-society) society, being reb
 
 **President:** Carlos Mezquita
 
+[Website](https://uopaisociety.github.io/) · [Website source](https://github.com/uopaisociety/uopaisociety.github.io) · [WhatsApp service](https://github.com/uopaisociety/whatsapp)
+
 ## What's here?
 
 - **[Roadmap](ROADMAP.md)** — Priorities for the 2026/27 rebuild.
@@ -20,6 +22,7 @@ We'll add resources as they're needed.
 
 Membership is free. Beginners are welcome, and you can take part without a committee role or a technical background.
 
+- [Join AI Society](https://uopaisociety.github.io/join/) · [Show the QR on a projector](https://uopaisociety.github.io/qr/)
 - [Join on UPSU](https://upsu.net/groups/8f8dp/ai-society)
 - [Linktree](https://linktr.ee/uopaisociety)
 - [Instagram](https://instagram.com/uopaisociety)
@@ -34,7 +37,7 @@ Our [Code of Conduct](https://github.com/uopaisociety/.github/blob/main/CODE_OF_
 
 ## Partner With Us / Sponsorships
 
-Work with Portsmouth student builders through a one-event pilot, a recruitment programme or a technical challenge. Read [Sponsorships](SPONSORS.md) or open the [interactive partnership prospectus](https://uopaisociety.github.io/society/brand/partnerships/) ([HTML source](brand/partnerships/index.html)).
+Work with Portsmouth student builders through a one-event pilot, a recruitment programme or a technical challenge. Read [Sponsorships](SPONSORS.md) or open the [interactive partnership prospectus](https://uopaisociety.github.io/partnerships/) ([HTML source](https://github.com/uopaisociety/uopaisociety.github.io/blob/main/public/partnerships/index.html)).
 
 ## Transparency & continuity
 
